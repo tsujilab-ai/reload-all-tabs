@@ -1,0 +1,10 @@
+{
+  "name": "reload-all-tabs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ブラウザの全タブを一括再読み込みする拡張",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

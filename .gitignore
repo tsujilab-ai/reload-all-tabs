@@ -1,0 +1,29 @@
+# 内部メモ・チーム作業ファイル（コミットしない）
+memory.md
+knowledge.md
+todo.md
+HANDOVER.md
+HANDOFF_*.md
+REFACTORING_*.md
+CODE_REVIEW_*.md
+CTO-AUDIT-REPORT.md
+.team/
+.worktrees/
+
+# 秘密値（拡張の署名鍵を含む）
+.env*
+!.env.example
+*.pem
+*.crx
+
+# Node
+node_modules/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ストア提出用の zip（scripts/package.py が作る）
+dist/
